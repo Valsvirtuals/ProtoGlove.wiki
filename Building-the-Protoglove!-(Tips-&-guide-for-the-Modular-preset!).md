@@ -64,10 +64,19 @@ Different controllers require different pieces, consult [P-C- controller mount](
 ## 6. Electronics ([P-E-32](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32))
 Currently, there are only 2 main different mounts for esp32s on the Protoglove, one for the [smaller esp32](https://www.amazon.com/AITRIP-ESP-WROOM-32-Bluetooth-Development-Compatible/dp/B08PTRLLDC/ref=sr_1_18?crid=2I2S8T367P8QQ&keywords=compact%2Besp32&qid=1649941617&s=electronics&sprefix=compact%2Besp32%2Celectronics%2C229&sr=1-18&th=1) and one for [Standard Esp32s](https://www.amazon.com/KeeYees-Development-Bluetooth-Microcontroller-ESP-WROOM-32/dp/B07QCP2451/ref=sr_1_3?crid=2M4QTB488U5GA&keywords=esp32&qid=1649941862&s=electronics&sprefix=esp32%2Celectronics%2C119&sr=1-3)
 
-Link for smaller one will be here later
+The link for the smaller ones will be here later
 
 [Link for bigger ones](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32)
 
-There are normal holders without a [mini snap point ](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32/P-E-32-Mb-A.stl) [P-E-32-H-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32/P-E-32-H-A.stl), a verticalal version of it [P-E-32-V-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32/P-E-32-V-A.stl) and a mini-snap point version [P-E-32-Ma-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32/P-E-32-Ma-A.stl) [P-E-32-Mb-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32/P-E-32-Mb-A.stl)
+There are normal holders without a [mini snap point ](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32/P-E-32-Mb-A.stl) [P-E-32-H-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32/P-E-32-H-A.stl), a vertical version of it [P-E-32-V-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32/P-E-32-V-A.stl) and a mini-snap point version [P-E-32-Ma-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32/P-E-32-Ma-A.stl) With the snap point [P-E-32-Mb-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32/P-E-32-Mb-A.stl)
+
+If you are using the smaller esp32, snap point makes sense, but the larger esp32 placement is slightly more complicated, so I recommend just printing the [normal](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32/P-E-32-H-A.stl) one and supergluing it.
+
+## 7. P-M-T tip modules - optional ([P-M-T](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-M-%20modules/P-M-T-%20tip%20modules)
+These Tip modules are 100% optional, if you want vibration haptic feedback, then print [P-M-T-LRA-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-M-%20modules/P-M-T-%20tip%20modules/P-M-T-LRA-A.stl)
+
+If you want additional features that might come in the future but are not interested in vibration motors, the normal one [P-M-T-1-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-M-%20modules/P-M-T-%20tip%20modules/P-M-T-1-A.stl) is fine too.
+
+
 
 
