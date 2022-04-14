@@ -15,7 +15,7 @@ For this preset, you will be using Curved compliant balanced Modular ([P-B-5-TH-
 
 To measure your circumference, just use a fabric measuring tape and wrap it around your hand! in **_INCHES_** (metal one works but don't hurt yourself >_<), Once you have your number, choose the plate with the number **CLOSEST** to the baseplates numbers in **_INCHES_**
 
-## 2. Choosing a Thumbplate! ([P-T-M-12](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-T-%20thumb%20plate/P-T-M%20modular))
+## 2. Choosing a Thumbplate! ([P-T-M](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-T-%20thumb%20plate/P-T-M%20modular))
 
 
 The thumb plate can be tricky because it is measured by measuring the distance from the corner of the plate to where the bottom of your thumb's cheekbone is **_(IN MILIMETERS)_**, it is a good idea to do a test print here and there to get the right size.
