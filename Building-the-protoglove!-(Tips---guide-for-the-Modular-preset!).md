@@ -21,7 +21,8 @@ To measure your circumference, just use a fabric measuring tape and wrap it arou
 The thumb plate can be tricky because it is measured by measuring the distance from the corner of the plate to where the bottom of your thumb's cheekbone is **_(IN MILIMETERS)_**, it is a good idea to do a test print here and there to get the right size.
 
 [Here's an example](https://imgur.com/xQcgVxD)
-[Measuring IT](https://imgur.com/wmz92r6)
+
+[Measuring it](https://imgur.com/wmz92r6)
 
 In this [case](https://imgur.com/wmz92r6) I chose a 27mm thumb piece (P-T-M-27)
 
