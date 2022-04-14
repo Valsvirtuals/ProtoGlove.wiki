@@ -50,4 +50,4 @@ To use it, make a copy, then punch in the number of pieces in **_Millimeters_** 
 
 For build plate size **5**, you will need **_2_** Small Latches ([2 x P-H-L-15-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness/P-H-L-%20latch/P-H-L-15-A.stl))
 
-For build plate size **7**, you will need **1 Large Latch & 1 Small Latch ([1 x P-H-L-15-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness/P-H-L-%20latch/P-H-L-15-A.stl) & [1 x P-H-L-19-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness/P-H-L-%20latch/P-H-L-19-A.stl) )
+For build plate size **7**, you will need **_1_** Large Latch & **_1_** Small Latch ([1 x P-H-L-15-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness/P-H-L-%20latch/P-H-L-15-A.stl) & [1 x P-H-L-19-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness/P-H-L-%20latch/P-H-L-19-A.stl) )
