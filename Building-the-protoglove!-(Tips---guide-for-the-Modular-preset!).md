@@ -1,7 +1,7 @@
 # So, you want to make your own protoglove? Here are some tips and guides on building one!
 
 [Modular Preset Parts List](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Presets/Modular.md)
-^^^^^
+
 Choosing parts can feel overwhelming, if this is your first time building a pair of protogloves or VR gloves, it is a good idea to try the preset above! O_O
 
 A list of things you need will be listed [here](https://github.com/Valsvirtuals/ProtoGlove#how-can-you-build-your-own-protoglove)
