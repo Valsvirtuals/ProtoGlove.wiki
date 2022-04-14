@@ -8,6 +8,7 @@ A list of things you need will be listed [here](https://github.com/Valsvirtuals/
 
 A Visual presentation of Assembling certain parts of the glove [here](https://www.youtube.com/watch?v=5-vP1U-F1cY)
 
+Building Indexter? Visit this BOM list for all the stuff you'll need
 Print Settings [here](https://www.youtube.com/watch?v=h2BsSOGpNHw)
 ## 1. First things first, ya gotta choose some baseplates! ( [P-B-5-TH-M](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-B-%20base%20plates/P-B-5-%20curved%20compliant%20balenced/P-B-5-TH-%20thumb%20plate%20%26%20harness/P-B-5-TH-M-%20modular) )
 
