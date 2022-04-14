@@ -64,3 +64,10 @@ Different controllers require different pieces, consult [P-C- controller mount](
 ## 6. Electronics ([P-E-32](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32))
 Currently, there are only 2 main different mounts for esp32s on the Protoglove, one for the [smaller esp32](https://www.amazon.com/AITRIP-ESP-WROOM-32-Bluetooth-Development-Compatible/dp/B08PTRLLDC/ref=sr_1_18?crid=2I2S8T367P8QQ&keywords=compact%2Besp32&qid=1649941617&s=electronics&sprefix=compact%2Besp32%2Celectronics%2C229&sr=1-18&th=1) and one for [Standard Esp32s](https://www.amazon.com/KeeYees-Development-Bluetooth-Microcontroller-ESP-WROOM-32/dp/B07QCP2451/ref=sr_1_3?crid=2M4QTB488U5GA&keywords=esp32&qid=1649941862&s=electronics&sprefix=esp32%2Celectronics%2C119&sr=1-3)
 
+Link for smaller one will be here later
+
+[Link for bigger ones](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32)
+
+
+
+
