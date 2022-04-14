@@ -7,6 +7,8 @@ Choosing parts can feel overwhelming, if this is your first time building a pair
 A list of things you need will be listed [here](https://github.com/Valsvirtuals/ProtoGlove#how-can-you-build-your-own-protoglove)
 
 A Visual presentation of Assembling certain parts of the glove [here](https://www.youtube.com/watch?v=5-vP1U-F1cY)
+
+Print Settings [here](https://www.youtube.com/watch?v=h2BsSOGpNHw)
 ## 1. First things first, ya gotta choose some baseplates! ( [P-B-5-TH-M](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-B-%20base%20plates/P-B-5-%20curved%20compliant%20balenced/P-B-5-TH-%20thumb%20plate%20%26%20harness/P-B-5-TH-M-%20modular) )
 
 For this preset, you will be using Curved compliant balanced Modular ([P-B-5-TH-M](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-B-%20base%20plates/P-B-5-%20curved%20compliant%20balenced/P-B-5-TH-%20thumb%20plate%20%26%20harness/P-B-5-TH-M-%20modular)) 
@@ -30,6 +32,8 @@ In this [case](https://imgur.com/wmz92r6) I have a 27mm, so print either 26 or 2
 
 Protoguides are pieces that guide strings or attach other modular pieces on top of them! for this guide, we're using Glued snap-on Modular wire pass-through! ([P-G-S-W-G](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-G-%20ProtoGuide/P-G-S-%20snap/P-G-S-W-%20wire%20pass%20trought/P-G-S-W-G-%20glued))
 
+These pieces should be printed with support, touching build plate setting, or be a weirdo like me and print them flat side down with no support.
+
 To choose the pieces, spread your hand into a high five, then measure the distance of every finger length from knuckle to knuckle.
 [Example](https://imgur.com/BaNUkfI)
 
@@ -39,6 +43,8 @@ Here is a google spreadsheet that will help you keep track of all the different 
 To use it, make a copy, then punch in the number of pieces in **_Millimeters_** that you need for your hand! a total will be automatically calculated, so you can print all of them at once!
 
 ## 4. Harness! ([P-H-L](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness/P-H-L-%20latch) & [P-H-P](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness/P-H-P-%20palm%20piece))
+
+For 
 
 
 
