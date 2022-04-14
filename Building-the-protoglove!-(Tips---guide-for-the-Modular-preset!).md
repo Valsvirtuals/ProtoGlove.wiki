@@ -4,13 +4,16 @@
 ^^^^^
 Choosing parts can feel overwhelming, if this is your first time building a pair of protogloves or VR gloves, it is a good idea to try the preset above! O_O
 
-## First things first, ya gotta choose some baseplates!
+A list of things you need will be listed [here](https://github.com/Valsvirtuals/ProtoGlove#how-can-you-build-your-own-protoglove)
+## 1. First things first, ya gotta choose some baseplates!
 
 For this preset, you will be using Curved compliant balanced ([P-B-5](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-B-%20base%20plates/P-B-5-%20curved%20compliant%20balenced)) 
 
 -In order to get the size right, you will have to measure the circumference of your hand (you know, to size it up)
 
-To measure your circumference, just use a fabric measuring tape and wrap it around your hand! in **_INCHES_** (metal one works but don't hurt yourself >_<)
+To measure your circumference, just use a fabric measuring tape and wrap it around your hand! in **_INCHES_** (metal one works but don't hurt yourself >_<), Once you have your number, choose the plate with the number **CLOSEST** to the baseplates numbers in **_INCHES_**
+
+## 2. 
 
 
 
