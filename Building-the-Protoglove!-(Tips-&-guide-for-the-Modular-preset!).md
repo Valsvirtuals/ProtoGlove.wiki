@@ -24,7 +24,7 @@ The thumb plate can be tricky because it is measured by measuring the distance f
 
 [Measuring it](https://imgur.com/wmz92r6)
 
-In this [case](https://imgur.com/wmz92r6) I have a 27mm, so print either 26 or 28 ([P-T-M-26-L](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-T-%20thumb%20plate/P-T-M%20modular/P-T-M-26-L.stl) & [P-T-M-26-R](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-T-%20thumb%20plate/P-T-M%20modular/P-T-M-26-R.stl) OR [P-T-M-28-L](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-T-%20thumb%20plate/P-T-M%20modular/P-T-M-28-L.stl) & [P-T-M-28-R](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-T-%20thumb%20plate/P-T-M%20modular/P-T-M-28-R.stl))
+In this [case](https://imgur.com/wmz92r6) I have a 27mm, so print either 26 or 28 ( [P-T-M-26-L](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-T-%20thumb%20plate/P-T-M%20modular/P-T-M-26-L.stl) & [P-T-M-26-R](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-T-%20thumb%20plate/P-T-M%20modular/P-T-M-26-R.stl) OR [P-T-M-28-L](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-T-%20thumb%20plate/P-T-M%20modular/P-T-M-28-L.stl) & [P-T-M-28-R](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-T-%20thumb%20plate/P-T-M%20modular/P-T-M-28-R.stl) )
 
 ## 3. Protoguides! ([P-G-S-W-G](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-G-%20ProtoGuide/P-G-S-%20snap/P-G-S-W-%20wire%20pass%20trought/P-G-S-W-G-%20glued))
 
