@@ -28,5 +28,14 @@ In this [case](https://imgur.com/wmz92r6) I chose a 27mm thumb piece (P-T-M-27)
 
 ## 3. Protoguides! ([P-G-S-W-G](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-G-%20ProtoGuide/P-G-S-%20snap/P-G-S-W-%20wire%20pass%20trought/P-G-S-W-G-%20glued))
 
+Protoguides are pieces that guide strings or attach other modular pieces on top of them! for this guide, we're using Glued snap-on Modular wire pass-through! ([P-G-S-W-G](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-G-%20ProtoGuide/P-G-S-%20snap/P-G-S-W-%20wire%20pass%20trought/P-G-S-W-G-%20glued))
+
+To choose the pieces, spread your hand into a high five, then measure the distance of every finger length from knuckle to knuckle.
+[Example](https://imgur.com/BaNUkfI)
+
+Here is a google spreadsheet that will help you keep track of all the different fingers!
+[Link](https://docs.google.com/spreadsheets/d/1C5bVJWm59s_xwr44uR1pPmk2iOA34a797Di6VcsSFUY/edit?usp=sharing)
+
+
 
 
