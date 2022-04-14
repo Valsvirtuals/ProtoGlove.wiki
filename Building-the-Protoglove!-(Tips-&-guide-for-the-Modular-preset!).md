@@ -53,3 +53,5 @@ For build plates size **5**, you will need **_2_** Small Latches ([2 x P-H-L-15-
 For build plates size **7**, you will need **_1_** Large Latch & **_1_** Small Latch ([1 x P-H-L-15-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness/P-H-L-%20latch/P-H-L-15-A.stl) & [1 x P-H-L-19-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness/P-H-L-%20latch/P-H-L-19-A.stl) )
 
 For build plates size **9** and above, you will need **_2_** Large Latches ([2 x P-H-L-19-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness/P-H-L-%20latch/P-H-L-19-A.stl))
+
+The palm piece is mostly preference, for size 5 and 7, I recommend between palm S and M, for 9 and above, M and L. ([Link](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness/P-H-P-%20palm%20piece))
