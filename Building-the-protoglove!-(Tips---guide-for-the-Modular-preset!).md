@@ -1,10 +1,10 @@
-So, you want to make your own protoglove? Here's some tips and guides on building one!
+# So, you want to make your own protoglove? Here are some tips and guides on building one!
 
 [Modular Preset Parts List](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Presets/Modular.md)
+^^^^^
+Choosing parts can feel overwhelming, if this is your first time building a pair of protogloves or VR gloves, it is a good idea to try the preset above! O_O
 
-Choosing parts can feel overwhelming, if this is your first time building a pair of protogloves or vrgloves, it is a good idea to try the preset above!
-
-First things first, ya gotta choose some baseplates!
+## First things first, ya gotta choose some baseplates!
 
 For this preset, you will be using Curved compliant balanced ([P-B-5](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-B-%20base%20plates/P-B-5-%20curved%20compliant%20balenced)) 
 
