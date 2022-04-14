@@ -1,0 +1,1 @@
+# Once you have all the parts you need for the gloves, if you have not, visit [here](https://github.com/Valsvirtuals/ProtoGlove/wiki/Choosing-Parts-&-Measurement-For-Your-First-Protoglove-guide!#so-you-want-to-make-your-own-protoglove-here-are-some-tips-and-guides-on-measuring-and-choosing-parts) for all the stuff you need!
