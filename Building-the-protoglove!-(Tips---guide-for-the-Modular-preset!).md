@@ -26,5 +26,7 @@ The thumb plate can be tricky because it is measured by measuring the distance f
 
 In this [case](https://imgur.com/wmz92r6) I chose a 27mm thumb piece (P-T-M-27)
 
+## 3. Protoguides! ([P-G-S-W-G](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-G-%20ProtoGuide/P-G-S-%20snap/P-G-S-W-%20wire%20pass%20trought/P-G-S-W-G-%20glued))
+
 
 
