@@ -36,6 +36,8 @@ To choose the pieces, spread your hand into a high five, then measure the distan
 Here is a google spreadsheet that will help you keep track of all the different fingers!
 [Link](https://docs.google.com/spreadsheets/d/1C5bVJWm59s_xwr44uR1pPmk2iOA34a797Di6VcsSFUY/edit?usp=sharing)
 
+To use it, make a copy, then punch in the number of pieces in **_Millimeters_** that you need for your hand! a total will be automatically calculated, so you can print all of them at once!
+
 
 
 
