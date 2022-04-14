@@ -11,7 +11,7 @@ A Visual presentation of Assembling certain parts of the glove [here](https://ww
 
 For this preset, you will be using Curved compliant balanced Modular ([P-B-5-TH-M](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-B-%20base%20plates/P-B-5-%20curved%20compliant%20balenced/P-B-5-TH-%20thumb%20plate%20%26%20harness/P-B-5-TH-M-%20modular)) 
 
--In order to get the size right, you will have to measure the circumference of your hand (you know, to size it up)
+-In order to get the size right, you will have to measure the circumference of your hand (you know, to size it up) [Example](https://www.google.com/url?sa=i&url=https%3A%2F%2Fglove.org%2FModern%2Fglovemeasure.php&psig=AOvVaw0rKFJ9peo1oe21n06-Oayp&ust=1650020325857000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCMjXsO2yk_cCFQAAAAAdAAAAABAD)
 
 To measure your circumference, just use a fabric measuring tape and wrap it around your hand! in **_INCHES_** (metal one works but don't hurt yourself >_<), Once you have your number, choose the plate with the number **CLOSEST** to the baseplates numbers in **_INCHES_**
 
