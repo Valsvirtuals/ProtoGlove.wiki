@@ -68,6 +68,6 @@ Link for smaller one will be here later
 
 [Link for bigger ones](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32)
 
-
+There are normal holders without a [mini snap point ](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32/P-E-32-Mb-A.stl) [P-E-32-H-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32/P-E-32-H-A.stl), a verticle version of it [P-E-32-V-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32/P-E-32-V-A.stl) 
 
 
