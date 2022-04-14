@@ -7,7 +7,7 @@ Choosing parts can feel overwhelming, if this is your first time building a pair
 A list of things you need will be listed [here](https://github.com/Valsvirtuals/ProtoGlove#how-can-you-build-your-own-protoglove)
 
 A Visual presentation of Assembling certain parts of the glove [here](https://www.youtube.com/watch?v=5-vP1U-F1cY)
-## 1. First things first, ya gotta choose some baseplates!
+## 1. First things first, ya gotta choose some baseplates! ([P-B-5-TH-M](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-B-%20base%20plates/P-B-5-%20curved%20compliant%20balenced/P-B-5-TH-%20thumb%20plate%20%26%20harness/P-B-5-TH-M-%20modular)
 
 For this preset, you will be using Curved compliant balanced ([P-B-5](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-B-%20base%20plates/P-B-5-%20curved%20compliant%20balenced)) 
 
@@ -15,8 +15,15 @@ For this preset, you will be using Curved compliant balanced ([P-B-5](https://gi
 
 To measure your circumference, just use a fabric measuring tape and wrap it around your hand! in **_INCHES_** (metal one works but don't hurt yourself >_<), Once you have your number, choose the plate with the number **CLOSEST** to the baseplates numbers in **_INCHES_**
 
-## 2. 
+## 2. Choosing a Thumbplate! (
 
+
+The thumb plate can be tricky because it is measured by measuring the distance from the corner of the plate to where the bottom of your thumb's cheekbone is **_(IN MILIMETERS)_**, it is a good idea to do a test print here and there to get the right size.
+
+[Here's an example](https://imgur.com/xQcgVxD)
+[Measuring IT](https://imgur.com/wmz92r6)
+
+In this [case](https://imgur.com/wmz92r6) I chose a 27mm thumb piece (P-T-M-27)
 
 
 
