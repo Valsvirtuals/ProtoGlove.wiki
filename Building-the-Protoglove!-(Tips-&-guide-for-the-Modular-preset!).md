@@ -44,7 +44,8 @@ To use it, make a copy, then punch in the number of pieces in **_Millimeters_** 
 
 ## 4. Harness! ([P-H-L](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness/P-H-L-%20latch) & [P-H-P](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness/P-H-P-%20palm%20piece))
 
-For 
+-The harness is a very tricky part, there are 2 different parts that you will need, Latches and the palm piece.
 
++Different baseplate sizes require different latch sizes, there a currently 2 different latch sizes, A smaller size _**15**_ and a larger size _**19**_
 
 
