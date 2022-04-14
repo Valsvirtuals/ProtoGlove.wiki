@@ -1,8 +1,8 @@
-# So, you want to make your own protoglove? Here are some tips and guides on building one!
+# So, you want to make your own Protoglove? Here are some tips and guides on building one!
 
 [Modular Preset Parts List](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Presets/Modular.md)
 
-Choosing parts can feel overwhelming, if this is your first time building a pair of protogloves or VR gloves, it is a good idea to try the preset above! O_O
+Choosing parts can feel overwhelming, if this is your first time building a pair of Protogloves or VR gloves, it is a good idea to try the preset above! O_O
 
 A list of things you need will be listed [here](https://github.com/Valsvirtuals/ProtoGlove#how-can-you-build-your-own-protoglove)
 
@@ -18,7 +18,7 @@ To measure your circumference, just use a fabric measuring tape and wrap it arou
 ## 2. Choosing a Thumbplate! ([P-T-M](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-T-%20thumb%20plate/P-T-M%20modular))
 
 
-The thumb plate can be tricky because it is measured by measuring the distance from the corner of the plate to where the bottom of your thumb's cheekbone is **_(IN MILIMETERS)_**, it is a good idea to do a test print here and there to get the right size.
+The thumb plate can be tricky because it is measured by measuring the distance from the corner of the plate to where the bottom of your thumb's cheekbone is **_(IN MILLIMETERS)_**, it is a good idea to do a test print here and there to get the right size.
 
 [Here's an example](https://imgur.com/xQcgVxD)
 
@@ -38,6 +38,7 @@ Here is a google spreadsheet that will help you keep track of all the different 
 
 To use it, make a copy, then punch in the number of pieces in **_Millimeters_** that you need for your hand! a total will be automatically calculated, so you can print all of them at once!
 
+## 4. Harness! ([P-H-L & P-H-P](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness))
 
 
 
