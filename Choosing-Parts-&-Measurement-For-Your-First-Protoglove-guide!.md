@@ -8,7 +8,7 @@ A list of things you need will be listed [here](https://github.com/Valsvirtuals/
 
 A Visual presentation of Assembling certain parts of the glove [here](https://www.youtube.com/watch?v=5-vP1U-F1cY)
 
-Building Indexter? Visit this BOM list for all the stuff you'll need
+Building Indexer? Visit this BOM list for all the stuff you'll need
 Print Settings [here](https://www.youtube.com/watch?v=h2BsSOGpNHw)
 ## 1. First things first, ya gotta choose some baseplates! ( [P-B-5-TH-M](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-B-%20base%20plates/P-B-5-%20curved%20compliant%20balenced/P-B-5-TH-%20thumb%20plate%20%26%20harness/P-B-5-TH-M-%20modular) )
 
@@ -78,7 +78,7 @@ These Tip modules are 100% optional, if you want vibration haptic feedback, then
 
 If you want additional features that might come in the future but are not interested in vibration motors, the normal one [P-M-T-1-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-M-%20modules/P-M-T-%20tip%20modules/P-M-T-1-A.stl) is fine too.
 
-# If you are building Indexter, you will need at least 5 [Green Potentiometers](https://www.amazon.com/TWTADE-Amplifier-Potentiometers-Knurled-RK097N-3-10K/dp/B07XQ1Q9RN/ref=asc_df_B07XQ1Q9RN/?tag=hyprod-20&linkCode=df0&hvadid=533426606375&hvpos=&hvnetw=g&hvrand=4349588142560567253&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9032181&hvtargid=pla-1439979761960&psc=1) for curl **per hand** or 10 for splay support **per hand**
+# If you are building Indexer, you will need at least 5 [Green Potentiometers](https://www.amazon.com/TWTADE-Amplifier-Potentiometers-Knurled-RK097N-3-10K/dp/B07XQ1Q9RN/ref=asc_df_B07XQ1Q9RN/?tag=hyprod-20&linkCode=df0&hvadid=533426606375&hvpos=&hvnetw=g&hvrand=4349588142560567253&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9032181&hvtargid=pla-1439979761960&psc=1) for curl **per hand** or 10 for splay support **per hand**
 
 ## Once you have all the parts printed, it's time to move on to the building! Here is a link to the build guide! LINK
 
