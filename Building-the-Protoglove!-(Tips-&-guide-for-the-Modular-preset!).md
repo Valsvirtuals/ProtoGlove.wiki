@@ -38,7 +38,7 @@ Here is a google spreadsheet that will help you keep track of all the different 
 
 To use it, make a copy, then punch in the number of pieces in **_Millimeters_** that you need for your hand! a total will be automatically calculated, so you can print all of them at once!
 
-## 4. Harness! ([P-H-L & P-H-P](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness))
+## 4. Harness! ([P-H-L](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness/P-H-L-%20latch) & [P-H-P](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-H-%20harness/P-H-P-%20palm%20piece))
 
 
 
