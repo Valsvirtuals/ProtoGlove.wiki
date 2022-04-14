@@ -72,7 +72,7 @@ There are normal holders without a [mini snap point ](https://github.com/Valsvir
 
 If you are using the smaller esp32, snap point makes sense, but the larger esp32 placement is slightly more complicated, so I recommend just printing the [normal](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-E-%20electronics/P-E-32-%20esp32/P-E-32-H-A.stl) one and supergluing it.
 
-## 7. P-M-T tip modules - optional ([P-M-T](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-M-%20modules/P-M-T-%20tip%20modules)
+## 7. P-M-T tip modules - optional ([P-M-T](https://github.com/Valsvirtuals/ProtoGlove/tree/main/Hardware/ProtoGlove%201.0/STL/P-M-%20modules/P-M-T-%20tip%20modules))
 These Tip modules are 100% optional, if you want vibration haptic feedback, then print [P-M-T-LRA-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-M-%20modules/P-M-T-%20tip%20modules/P-M-T-LRA-A.stl)
 
 If you want additional features that might come in the future but are not interested in vibration motors, the normal one [P-M-T-1-A](https://github.com/Valsvirtuals/ProtoGlove/blob/main/Hardware/ProtoGlove%201.0/STL/P-M-%20modules/P-M-T-%20tip%20modules/P-M-T-1-A.stl) is fine too.
