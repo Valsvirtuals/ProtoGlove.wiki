@@ -70,6 +70,7 @@ _-This part is tricky, but not difficult if done right, and be careful not to bu
 + add a nail to lock your controller mount in place, you can also use a short m2 or m3 screw to bolt it into place!
 ## 11. Adding your esp32 mount!
 -If you are using the D1 Mini NodeMCU ES (2, like the one Val has, just pop the little mount button into the frame and attach it onto the glove, ([like this](https://youtu.be/5-vP1U-F1cY?t=1240)) 
+
 -If you are using a standardly sized Esp32s Dev Board, you can use the mount button, or superglue the frame for better rigidity.
 
 ## 12. Your base preset is complete!
