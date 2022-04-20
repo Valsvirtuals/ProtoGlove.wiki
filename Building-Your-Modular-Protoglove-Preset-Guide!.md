@@ -11,6 +11,7 @@ Here are all the parts you will need to rim:
 
 ## 2. You gotta sand all the surface that needs to be glued on!
 _**you can use sand paper from 240 grit to beyond**_
+
 There will be a couple of places that you need to sand down:
 
 -baseplate thumb plate attachment place ([example](https://imgur.com/GEb52JG))
